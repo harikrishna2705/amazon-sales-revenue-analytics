@@ -56,6 +56,7 @@ The analysis includes SQL concepts such as:
 - ORDER BY
 
 ## Power BI Dashboard
+![Amazon Sales Analytics Dashboard](dashboard.png)
 
 An interactive Power BI dashboard was created with the following KPIs:
 
